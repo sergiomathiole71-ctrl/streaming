@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamTech - Portal de Streaming Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Animated -->
+    <div class="bg-animation">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="particle-field"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-play-circle"></i>
+                <span>StreamTech</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#plans" class="nav-link">Planos</a></li>
+                <li><a href="#features" class="nav-link">Recursos</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Streaming</span>
+                <br>
+                <span class="hero-subtitle">do Futuro</span>
+            </h1>
+            <p class="hero-description">
+                Acesso ilimitado ao universo do entretenimento com tecnologia de ponta
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">Serviços</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="100000">0</span>
+                    <span class="stat-label">Títulos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label">K Ultra HD</span>
+                </div>
+            </div>
+            <button class="cta-button" onclick="scrollToPlans()">
+                <span>Explorar Planos</span>
+                <i class="fas fa-rocket"></i>
+            </button>
+        </div>
+        <div class="hero-visual">
+            <div class="hologram-container">
+                <div class="hologram-card netflix">
+                    <div class="card-content">
+                        <i class="fab fa-netflix"></i>
+                        <span>Netflix 4K</span>
+                    </div>
+                </div>
+                <div class="hologram-card disney">
+                    <div class="card-content">
+                        <i class="fas fa-castle"></i>
+                        <span>Disney+</span>
+                    </div>
+                </div>
+                <div class="hologram-card hbo">
+                    <div class="card-content">
+                        <i class="fas fa-dragon"></i>
+                        <span>HBO Max</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos Section -->
+    <section id="plans" class="plans-section">
+        <div class="container">
+            <h2 class="section-title">Planos Exclusivos</h2>
+            <div class="plans-grid">
+                <div class="plan-card basic">
+                    <div class="card-header">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">R$</span>
+                            <span class="amount">29,90</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 3 serviços</li>
+                            <li><i class="fas fa-check"></i> HD Quality</li>
+                            <li><i class="fas fa-check"></i> 1 dispositivo</li>
+                            <li><i class="fas fa-check"></i> Suporte básico</li>
+                        </ul>
+                    </div>
+                    <button class="plan-button">Assinar</button>
+                </div>
+
+                <div class="plan-card premium">
+                    <div class="popular-badge">Mais Popular</div>
+                    <div class="card-header">
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="currency">R$</span>
+                            <span class="amount">49,90</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 8 serviços</li>
+                            <li><i class="fas fa-check"></i> 4K Ultra HD</li>
+                            <li><i class="fas fa-check"></i> 4 dispositivos</li>
+                            <li><i class="fas fa-check"></i> Suporte prioritário</li>
+                            <li><i class="fas fa-check"></i> Downloads offline</li>
+                        </ul>
+                    </div>
+                    <button class="plan-button">Assinar</button>
+                </div>
+
+                <div class="plan-card ultimate">
+                    <div class="card-header">
+                        <h3>Ultimate</h3>
+                        <div class="price">
+                            <span class="currency">R$</span>
+                            <span class="amount">79,90</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <div class="card-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Todos os serviços</li>
+                            <li><i class="fas fa-check"></i> 8K Quality</li>
+                            <li><i class="fas fa-check"></i> 8 dispositivos</li>
+                            <li><i class="fas fa-check"></i> Suporte VIP 24/7</li>
+                            <li><i class="fas fa-check"></i> Conteúdo exclusivo</li>
+                            <li><i class="fas fa-check"></i> IA de recomendações</li>
+                        </ul>
+                    </div>
+                    <button class="plan-button">Assinar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Serviços Disponíveis</h2>
+            <div class="services-grid">
+                <div class="service-card netflix-card">
+                    <div class="service-icon">
+                        <i class="fab fa-netflix"></i>
+                    </div>
+                    <h3>Netflix 4K</h3>
+                    <p>Catálogo completo com filmes e séries originais em 4K HDR</p>
+                    <div class="service-stats">
+                        <span>15.000+ títulos</span>
+                        <span>4K HDR</span>
+                    </div>
+                </div>
+
+                <div class="service-card disney-card">
+                    <div class="service-icon">
+                        <i class="fas fa-castle"></i>
+                    </div>
+                    <h3>Disney+</h3>
+                    <p>Universo completo Disney, Marvel, Star Wars e National Geographic</p>
+                    <div class="service-stats">
+                        <span>8.000+ títulos</span>
+                        <span>IMAX Enhanced</span>
+                    </div>
+                </div>
+
+                <div class="service-card hbo-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dragon"></i>
+                    </div>
+                    <h3>HBO Max</h3>
+                    <p>Produções premiadas HBO e Warner Bros em 4K Dolby Vision</p>
+                    <div class="service-stats">
+                        <span>10.000+ títulos</span>
+                        <span>Dolby Vision</span>
+                    </div>
+                </div>
+
+                <div class="service-card prime-card">
+                    <div class="service-icon">
+                        <i class="fab fa-amazon"></i>
+                    </div>
+                    <h3>Prime Video</h3>
+                    <p>Amazon Originals e blockbusters com tecnologia X-Ray</p>
+                    <div class="service-stats">
+                        <span>20.000+ títulos</span>
+                        <span>X-Ray 4K</span>
+                    </div>
+                </div>
+
+                <div class="service-card apple-card">
+                    <div class="service-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>Apple TV+</h3>
+                    <p>Séries premiadas com qualidade cinematográfica</p>
+                    <div class="service-stats">
+                        <span>200+ originais</span>
+                        <span>4K Dolby Vision</span>
+                    </div>
+                </div>
+
+                <div class="service-card paramount-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Paramount+</h3>
+                    <p>CBS, Comedy Central, Nickelodeon e muito mais</p>
+                    <div class="service-stats">
+                        <span>12.000+ títulos</span>
+                        <span>Live TV 4K</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Tecnologia de Ponta</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>IA Avançada</h3>
+                    <p>Recomendações personalizadas com inteligência artificial</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Segurança Total</h3>
+                    <p>Proteção contra malware e criptografia de ponta</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Sync</h3>
+                    <p>Sincronização perfeita entre todos os dispositivos</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-vr-cardboard"></i>
+                    </div>
+                    <h3>VR Ready</h3>
+                    <p>Compatível com realidade virtual e aumentada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Fale Conosco</h3>
+                    <p>Estamos disponíveis 24/7 para atender você</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-whatsapp"></i>
+                            <span>WhatsApp: (11) 99999-9999</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: contato@streamtech.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-headset"></i>
+                            <span>Suporte: 0800-123-4567</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu email" required>
+                    <textarea placeholder="Sua mensagem" required></textarea>
+                    <button type="submit" class="submit-button">
+                        <span>Enviar Mensagem</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>StreamTech</h4>
+                    <p>O futuro do streaming está aqui</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#plans">Planos</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#features">Recursos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#contact">Contato</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 StreamTech. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
